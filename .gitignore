@@ -1,0 +1,4 @@
+*.pth
+FER2013/*
+FER2013_split/*
+
